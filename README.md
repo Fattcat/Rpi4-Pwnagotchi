@@ -1,2 +1,2 @@
 # Rpi4-Pwnagotchi
-Custom
+- For educational purposes only!
